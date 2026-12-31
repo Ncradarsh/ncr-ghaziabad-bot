@@ -1,0 +1,4 @@
+# Ghaziabad News Feeds
+https://www.amarujala.com/rss/ghaziabad.xml
+https://api.livehindustan.com/feeds/rss/ncr/ghaziabad/rssfeed.xml
+https://www.bhaskar.com/rss-v1--category-2052.xml
